@@ -1,7 +1,7 @@
 name: IntensifyEnhancer
-version: 1.5
+version: 1.6
 main: cn.huiji.intensifyenhancer.IntensifyEnhancer
-api-version: 1.21
+api-version: 1.26
 depend:
    - PlayerPoints
 

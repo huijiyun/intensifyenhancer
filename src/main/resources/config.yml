@@ -1,12 +1,8 @@
-exp-mode: "level" # points 或 level
-# 点券强化消耗（PlayerPoints）
+exp-mode: "level" # level（按等级扣）或 points（按累计经验扣）
+# 点券兑换消耗（PlayerPoints）
 money-cost: 10
-# 经验强化消耗（总经验值，非等级）
+# 经验兑换消耗：exp-mode=level 时按等级扣，points 时按累计经验扣
 exp-cost: 5
-command:
-  enable-cost: false
-  money-cost: 20
-  exp-cost: 10
 
 success-message: "<green>强化成功！"
 fail-message: "<red>资源不足！"
